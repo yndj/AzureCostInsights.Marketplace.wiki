@@ -1,0 +1,1 @@
+https://github.com/yndj/AzureCostInsights.Marketplace.wiki.git
